@@ -569,4 +569,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**StockFlow Backend** - Built with ❤️ using Spring Boot 3 and Java
+**StockFlow Backend** - Built with ❤️ using Spring Boot 3 and Java.
