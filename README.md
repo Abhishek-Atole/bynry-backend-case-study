@@ -70,7 +70,7 @@ src/
 
 1. **Clone the Repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Abhishek-Atole/bynry-backend-case-study
    cd bynry-backend-case-study
    ```
 
